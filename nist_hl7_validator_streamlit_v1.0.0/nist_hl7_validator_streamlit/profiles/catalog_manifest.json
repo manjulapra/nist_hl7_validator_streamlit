@@ -1,0 +1,164 @@
+[
+  {
+    "id": "eDOS_GU_Profile",
+    "name": "eDOS GU — Globally Unique Identifiers",
+    "group": "eDOS",
+    "oid": "2.16.840.1.113883.9.70",
+    "message_type": "MFN^M16^MFN_M16",
+    "role": "Test compendium sender",
+    "release": "HL7 v2.5.1 Laboratory Implementation Guide Suite (legacy DSTU R2)"
+  },
+  {
+    "id": "eDOS_NG_Profile",
+    "name": "eDOS NG — Non-Globally Unique Identifiers",
+    "group": "eDOS",
+    "oid": "2.16.840.1.113883.9.71",
+    "message_type": "MFN^M16^MFN_M16",
+    "role": "Test compendium sender",
+    "release": "HL7 v2.5.1 Laboratory Implementation Guide Suite (legacy DSTU R2)"
+  },
+  {
+    "id": "eDOS_GU_Response_Profile",
+    "name": "eDOS GU Response — Globally Unique Identifiers",
+    "group": "eDOS",
+    "oid": "2.16.840.1.113883.9.75",
+    "message_type": "MFK^M16^MFK_M16",
+    "role": "Test compendium receiver response",
+    "release": "HL7 v2.5.1 Laboratory Implementation Guide Suite (legacy DSTU R2)"
+  },
+  {
+    "id": "eDOS_NG_Response_Profile",
+    "name": "eDOS NG Response — Non-Globally Unique Identifiers",
+    "group": "eDOS",
+    "oid": "2.16.840.1.113883.9.76",
+    "message_type": "MFK^M16^MFK_M16",
+    "role": "Test compendium receiver response",
+    "release": "HL7 v2.5.1 Laboratory Implementation Guide Suite (legacy DSTU R2)"
+  },
+  {
+    "id": "LOI_GU_PRU_Profile",
+    "name": "LOI GU PRU — Globally unique IDs; placer order number uniquely identifies the test",
+    "group": "LOI",
+    "oid": "2.16.840.1.113883.9.85",
+    "message_type": "OML^O21^OML_O21",
+    "role": "Laboratory order sender",
+    "release": "HL7 v2.5.1 Laboratory Implementation Guide Suite (legacy DSTU R2)"
+  },
+  {
+    "id": "LOI_GU_PRN_Profile",
+    "name": "LOI GU PRN — Globally unique IDs; placer order plus service identifier identifies the test",
+    "group": "LOI",
+    "oid": "2.16.840.1.113883.9.86",
+    "message_type": "OML^O21^OML_O21",
+    "role": "Laboratory order sender",
+    "release": "HL7 v2.5.1 Laboratory Implementation Guide Suite (legacy DSTU R2)"
+  },
+  {
+    "id": "LOI_NG_PRU_Profile",
+    "name": "LOI NG PRU — Non-globally unique IDs; placer order number uniquely identifies the test",
+    "group": "LOI",
+    "oid": "2.16.840.1.113883.9.87",
+    "message_type": "OML^O21^OML_O21",
+    "role": "Laboratory order sender",
+    "release": "HL7 v2.5.1 Laboratory Implementation Guide Suite (legacy DSTU R2)"
+  },
+  {
+    "id": "LOI_NG_PRN_Profile",
+    "name": "LOI NG PRN — Non-globally unique IDs; placer order plus service identifier identifies the test",
+    "group": "LOI",
+    "oid": "2.16.840.1.113883.9.88",
+    "message_type": "OML^O21^OML_O21",
+    "role": "Laboratory order sender",
+    "release": "HL7 v2.5.1 Laboratory Implementation Guide Suite (legacy DSTU R2)"
+  },
+  {
+    "id": "LOI_GU_Response_Profile",
+    "name": "LOI GU Response — Globally Unique Identifiers",
+    "group": "LOI",
+    "oid": "2.16.840.1.113883.9.92",
+    "message_type": "ORL^O22^ORL_O22",
+    "role": "Laboratory order receiver response",
+    "release": "HL7 v2.5.1 Laboratory Implementation Guide Suite (legacy DSTU R2)"
+  },
+  {
+    "id": "LOI_NG_Response_Profile",
+    "name": "LOI NG Response — Non-Globally Unique Identifiers",
+    "group": "LOI",
+    "oid": "2.16.840.1.113883.9.93",
+    "message_type": "ORL^O22^ORL_O22",
+    "role": "Laboratory order receiver response",
+    "release": "HL7 v2.5.1 Laboratory Implementation Guide Suite (legacy DSTU R2)"
+  },
+  {
+    "id": "LRI_GU_RU_Profile",
+    "name": "LRI GU RU — Globally unique IDs; order number uniquely identifies the test",
+    "group": "LRI",
+    "oid": "2.16.840.1.113883.9.17",
+    "message_type": "ORU^R01^ORU_R01",
+    "role": "Laboratory result sender",
+    "release": "HL7 v2.5.1 Laboratory Implementation Guide Suite (legacy DSTU R2)"
+  },
+  {
+    "id": "LRI_GU_RN_Profile",
+    "name": "LRI GU RN — Globally unique IDs; order plus service identifier identifies the test",
+    "group": "LRI",
+    "oid": "2.16.840.1.113883.9.18",
+    "message_type": "ORU^R01^ORU_R01",
+    "role": "Laboratory result sender",
+    "release": "HL7 v2.5.1 Laboratory Implementation Guide Suite (legacy DSTU R2)"
+  },
+  {
+    "id": "LRI_NG_RU_Profile",
+    "name": "LRI NG RU — Non-globally unique IDs; order number uniquely identifies the test",
+    "group": "LRI",
+    "oid": "2.16.840.1.113883.9.19",
+    "message_type": "ORU^R01^ORU_R01",
+    "role": "Laboratory result sender",
+    "release": "HL7 v2.5.1 Laboratory Implementation Guide Suite (legacy DSTU R2)"
+  },
+  {
+    "id": "LRI_NG_RN_Profile",
+    "name": "LRI NG RN — Non-globally unique IDs; order plus service identifier identifies the test",
+    "group": "LRI",
+    "oid": "2.16.840.1.113883.9.20",
+    "message_type": "ORU^R01^ORU_R01",
+    "role": "Laboratory result sender",
+    "release": "HL7 v2.5.1 Laboratory Implementation Guide Suite (legacy DSTU R2)"
+  },
+  {
+    "id": "LRI_NG_Acknowledgement_Profile",
+    "name": "LRI NG Acknowledgement",
+    "group": "LRI",
+    "oid": "2.16.840.1.113883.9.27",
+    "message_type": "ACK^R01^ACK",
+    "role": "Laboratory result receiver response",
+    "release": "HL7 v2.5.1 Laboratory Implementation Guide Suite (legacy DSTU R2)"
+  },
+  {
+    "id": "LRI_GU_Acknowledgement_Profile",
+    "name": "LRI GU Acknowledgement",
+    "group": "LRI",
+    "oid": "2.16.840.1.113883.9.28",
+    "message_type": "ACK^R01^ACK",
+    "role": "Laboratory result receiver response",
+    "release": "HL7 v2.5.1 Laboratory Implementation Guide Suite (legacy DSTU R2)"
+  },
+  {
+    "id": "PHLabReportSender",
+    "name": "ELR Public Health Laboratory Result — Sender",
+    "group": "ELR",
+    "oid": "2.16.840.1.113883.9.10",
+    "message_type": "ORU^R01^ORU_R01",
+    "role": "Electronic laboratory report sender",
+    "release": "HL7 v2.5.1 Laboratory Implementation Guide Suite (legacy DSTU R2)"
+  },
+  {
+    "id": "PHLabReportReceiver",
+    "name": "ELR Public Health Laboratory Result — Receiver/Batch",
+    "group": "ELR",
+    "oid": "2.16.840.1.113883.9.11",
+    "message_type": "ORU^R01^ORU_R01",
+    "role": "Electronic laboratory report receiver profile",
+    "release": "HL7 v2.5.1 Laboratory Implementation Guide Suite (legacy DSTU R2)"
+  }
+]

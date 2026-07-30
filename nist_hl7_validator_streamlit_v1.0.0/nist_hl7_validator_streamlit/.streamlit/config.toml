@@ -1,0 +1,15 @@
+[server]
+address = "127.0.0.1"
+headless = true
+maxUploadSize = 25
+fileWatcherType = "poll"
+
+[browser]
+gatherUsageStats = false
+
+[theme]
+primaryColor = "#17324d"
+backgroundColor = "#f1f4f6"
+secondaryBackgroundColor = "#e8edf1"
+textColor = "#182733"
+font = "sans serif"
